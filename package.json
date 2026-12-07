@@ -20,7 +20,7 @@
     "openai": "^4.55.4",
     "react": "^18",
     "react-dom": "^18",
-    "wrangler": "^4.164.0"
+    "wrangler": "^4.171.0"
   },
   "devDependencies": {
     "@types/node": "^20",
@@ -33,6 +33,7 @@
   "overrides": {
     "postcss": "^8.5.32",
     "minimatch": "^11.0.1",
-    "glob@^13.0.0": "^14.0.2"
+    "glob@^13.0.0": "^14.0.2",
+    "terser": "^5.51.3"
   }
 }
